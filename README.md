@@ -38,7 +38,7 @@ For all Cloud Native Community Groups, CNCF offers the following benefits:
 - Service coverage for the hosted community platform, Open Community Groups
   - This includes support from CNCF (Audra Montenegro and Helena Spease).
 - [Office Hours](https://ocgroups.dev/cncf/group/gcprdx7) hosted regularly by a regional CNCF Ambassador.
-- Credly badges for organizers! We would like to recognize your efforts for helping make Cloud Native ubiquitous. To qualify, each December we will see if you have been an organizer for the duration of the year.
+- Credly badges for organizers! We would like to recognize your efforts for helping make Cloud Native ubiquitous. To qualify, a group must host 8+ virtual meetups in one year, or 4+ in-person meetups. You will also qualify if you have organzied a mix of meetups (i.e. 6 virtual meetups and 2 in-person meetups).
 - 5 free certification vouchers for remaining an active chapter year-round. This means at least one (1) in-person event each quarter with more than 10 attendees (not just registrations). So keep track of your event attendance! These are now upon request only via community-groups@cncf.io.
 
 ✒️ NOTE: With over 200 active global chapters, we cannot monetarily support your community group with sponsorships outside what is listed above, but we are always looking into adding more incentives.
